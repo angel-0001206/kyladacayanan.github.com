@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Kyla</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #87ceeb, #e0f7ff);
+      color: #333;
+    }header {
+  text-align: center;
+  padding: 80px 20px 40px;
+  color: #fff;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+header p {
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.01);
+}
+
+.card h2 {
+  margin-top: 0;
+  font-weight: 600;
+  color: #2a6f97;
+}
+
+.card p {
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 0.85rem;
+  color: #fff;
+  opacity: 0.8;
+}
+
+/* subtle floating effect */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.card {
+  animation: float 6s ease-in-out infinite;
+}
+
+  </style>
+</head>
+<body>  <header>
+    <h1>Hi, I’m Kyla ☁️</h1>
+    <p>just a simple introduction about me</p>
+  </header>  <section class="container"><div class="card">
+  <h2>About Me</h2>
+  <p>Hi, I’m Kyla. I’m the type of person who really enjoys meeting new people and building connections. Madali lang akong kausap and I try my best to make people feel comfortable around me. I don’t like awkward vibes, so as much as possible, I keep things light, friendly, and chill. I also like talking to different kinds of people because I feel like there’s always something new to learn from them.</p>
+
+  <p>I’d say I’m naturally sociable, but at the same time, hindi naman ako yung super loud type all the time. I just know how to adjust depending on the situation. I can be serious when needed, but most of the time, I’m actually funny and playful. I like joking around and making the mood less stressful, especially kapag medyo tense na yung paligid.</p>
+
+  <p>Aside from my personality, I’m also someone who’s really into making money and being productive. I have a business mindset, and I don’t like just sitting around doing nothing. I currently help manage our piggery, and sometimes I sell frozen foods and snacks. It may seem simple, but for me, it’s already a good start. I like the idea of earning on my own and slowly building something for myself.</p>
+
+  <p>Siguro overall, I’m a mix of pagiging friendly and pagiging goal-driven. I enjoy having fun and making connections, but I also know my priorities. I’m not perfect, and I’m still figuring things out, pero I try to improve little by little. I just want to grow, earn, and at the same time, stay true to who I am.</p>
+</div>
+
+  </section>  <footer>
+    made with sky blue energy ☁️
+  </footer></body>
+</html>
